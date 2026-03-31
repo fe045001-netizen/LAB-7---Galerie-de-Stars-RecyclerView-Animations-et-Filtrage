@@ -25,15 +25,29 @@ La mise en œuvre d’un filtrage dynamique
 Le projet est organisé comme suit :
 StarsGallery2/
 ├─ app/
+
 │  ├─ src/main/java/com/example/starsgallery/
-│  │  ├─ adapter/       # StarAdapter.java
-│  │  ├─ beans/         # Star.java
-│  │  ├─ service/       # StarService.java
+
+│  │  ├─ adapter/       # StarAdapter.java – Adapter RecyclerView avec filtrage et popup
+
+
+│  │  ├─ beans/         # Star.java – Modèle de données Star
+
+
+│  │  ├─ service/       # StarService.java – Singleton pour gérer les stars
+
+
 │  │  ├─ ui/            # SplashActivity.java, ListActivity.java
+
+
 │  ├─ res/
-│  │  ├─ layout/        # activity_list.xml, star_item.xml, star_edit_item.xml, activity_splash.xml
-│  │  ├─ menu/          # menu.xml
-│  │  ├─ drawable/      # images des stars, ic_search, ic_launcher
+
+│  │  ├─ layout/        # XML layouts : activity_list.xml, star_item.xml, 
+
+
+star_edit_item.xml, activity_splash.xml
+│  │  ├─ menu/          # menu.xml – Barre de menu avec SearchView et partage
+│  │  ├─ drawable/      # Images des stars, ic_launcher, ic_search
 
 # Demo
 
