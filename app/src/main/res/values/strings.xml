@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">StarsGallery</string>
+    <string name="star_name">Star Name</string>
+    <string name="star_image">Star Image</string>
+    <string name="label_id">id</string>
+    <string name="logo_desc">C\'est le logo de l\'application</string>
+    <string name="image_desc">Image star</string>
+</resources>
