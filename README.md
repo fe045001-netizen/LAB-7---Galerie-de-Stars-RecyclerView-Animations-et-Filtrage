@@ -30,23 +30,19 @@ StarsGallery2/
 
 │  │  ├─ adapter/       # StarAdapter.java – Adapter RecyclerView avec filtrage et popup
 
-
 │  │  ├─ beans/         # Star.java – Modèle de données Star
-
 
 │  │  ├─ service/       # StarService.java – Singleton pour gérer les stars
 
-
 │  │  ├─ ui/            # SplashActivity.java, ListActivity.java
-
 
 │  ├─ res/
 
 │  │  ├─ layout/        # XML layouts : activity_list.xml, star_item.xml, 
-
-
 star_edit_item.xml, activity_splash.xml
+
 │  │  ├─ menu/          # menu.xml – Barre de menu avec SearchView et partage
+
 │  │  ├─ drawable/      # Images des stars, ic_launcher, ic_search
 
 # Demo
